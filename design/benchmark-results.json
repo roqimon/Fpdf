@@ -1,0 +1,323 @@
+{
+  "startup": {
+    "runs": [
+      {
+        "ok": true,
+        "milliseconds": 42.7254,
+        "workingSetBytes": 12894208
+      },
+      {
+        "ok": true,
+        "milliseconds": 44.1765,
+        "workingSetBytes": 12083200
+      },
+      {
+        "ok": true,
+        "milliseconds": 47.2702,
+        "workingSetBytes": 12083200
+      },
+      {
+        "ok": true,
+        "milliseconds": 46.2505,
+        "workingSetBytes": 12079104
+      },
+      {
+        "ok": true,
+        "milliseconds": 49.4432,
+        "workingSetBytes": 12087296
+      },
+      {
+        "ok": true,
+        "milliseconds": 51.9169,
+        "workingSetBytes": 12091392
+      },
+      {
+        "ok": true,
+        "milliseconds": 46.6309,
+        "workingSetBytes": 12083200
+      },
+      {
+        "ok": true,
+        "milliseconds": 45.6758,
+        "workingSetBytes": 12070912
+      },
+      {
+        "ok": true,
+        "milliseconds": 45.3742,
+        "workingSetBytes": 12083200
+      },
+      {
+        "ok": true,
+        "milliseconds": 54.7326,
+        "workingSetBytes": 12062720
+      },
+      {
+        "ok": true,
+        "milliseconds": 46.9815,
+        "workingSetBytes": 12083200
+      },
+      {
+        "ok": true,
+        "milliseconds": 49.0776,
+        "workingSetBytes": 12087296
+      },
+      {
+        "ok": true,
+        "milliseconds": 46.0696,
+        "workingSetBytes": 12062720
+      },
+      {
+        "ok": true,
+        "milliseconds": 50.4891,
+        "workingSetBytes": 12070912
+      },
+      {
+        "ok": true,
+        "milliseconds": 43.3352,
+        "workingSetBytes": 12095488
+      },
+      {
+        "ok": true,
+        "milliseconds": 43.3629,
+        "workingSetBytes": 12075008
+      },
+      {
+        "ok": true,
+        "milliseconds": 44.2997,
+        "workingSetBytes": 12083200
+      },
+      {
+        "ok": true,
+        "milliseconds": 44.2182,
+        "workingSetBytes": 12079104
+      },
+      {
+        "ok": true,
+        "milliseconds": 47.4199,
+        "workingSetBytes": 12075008
+      },
+      {
+        "ok": true,
+        "milliseconds": 48.3169,
+        "workingSetBytes": 12079104
+      }
+    ],
+    "p95_ms": 51.9169,
+    "median_ms": 46.4407
+  },
+  "text100": {
+    "runs": [
+      {
+        "ok": true,
+        "milliseconds": 75.7069,
+        "workingSetBytes": 23728128
+      },
+      {
+        "ok": true,
+        "milliseconds": 76.5778,
+        "workingSetBytes": 23719936
+      },
+      {
+        "ok": true,
+        "milliseconds": 71.9012,
+        "workingSetBytes": 23740416
+      },
+      {
+        "ok": true,
+        "milliseconds": 66.8544,
+        "workingSetBytes": 23703552
+      },
+      {
+        "ok": true,
+        "milliseconds": 71.2632,
+        "workingSetBytes": 23715840
+      },
+      {
+        "ok": true,
+        "milliseconds": 75.497,
+        "workingSetBytes": 23678976
+      },
+      {
+        "ok": true,
+        "milliseconds": 67.3957,
+        "workingSetBytes": 23740416
+      },
+      {
+        "ok": true,
+        "milliseconds": 71.0378,
+        "workingSetBytes": 23719936
+      },
+      {
+        "ok": true,
+        "milliseconds": 72.8226,
+        "workingSetBytes": 23736320
+      },
+      {
+        "ok": true,
+        "milliseconds": 70.332,
+        "workingSetBytes": 23707648
+      },
+      {
+        "ok": true,
+        "milliseconds": 67.3227,
+        "workingSetBytes": 23695360
+      },
+      {
+        "ok": true,
+        "milliseconds": 67.1099,
+        "workingSetBytes": 24100864
+      },
+      {
+        "ok": true,
+        "milliseconds": 71.8251,
+        "workingSetBytes": 23699456
+      },
+      {
+        "ok": true,
+        "milliseconds": 69.2898,
+        "workingSetBytes": 23724032
+      },
+      {
+        "ok": true,
+        "milliseconds": 68.0951,
+        "workingSetBytes": 23719936
+      },
+      {
+        "ok": true,
+        "milliseconds": 72.7248,
+        "workingSetBytes": 23711744
+      },
+      {
+        "ok": true,
+        "milliseconds": 68.5248,
+        "workingSetBytes": 23699456
+      },
+      {
+        "ok": true,
+        "milliseconds": 70.1373,
+        "workingSetBytes": 23715840
+      },
+      {
+        "ok": true,
+        "milliseconds": 68.6763,
+        "workingSetBytes": 23703552
+      },
+      {
+        "ok": true,
+        "milliseconds": 64.9726,
+        "workingSetBytes": 23719936
+      }
+    ],
+    "p95_ms": 75.7069,
+    "median_ms": 70.23464999999999
+  },
+  "scan100": {
+    "runs": [
+      {
+        "ok": true,
+        "milliseconds": 89.3044,
+        "workingSetBytes": 21925888
+      },
+      {
+        "ok": true,
+        "milliseconds": 90.7364,
+        "workingSetBytes": 21917696
+      },
+      {
+        "ok": true,
+        "milliseconds": 87.8282,
+        "workingSetBytes": 21917696
+      },
+      {
+        "ok": true,
+        "milliseconds": 95.5235,
+        "workingSetBytes": 21909504
+      },
+      {
+        "ok": true,
+        "milliseconds": 92.0197,
+        "workingSetBytes": 21925888
+      },
+      {
+        "ok": true,
+        "milliseconds": 87.875,
+        "workingSetBytes": 21929984
+      },
+      {
+        "ok": true,
+        "milliseconds": 81.3652,
+        "workingSetBytes": 21925888
+      },
+      {
+        "ok": true,
+        "milliseconds": 91.1522,
+        "workingSetBytes": 21929984
+      },
+      {
+        "ok": true,
+        "milliseconds": 82.0835,
+        "workingSetBytes": 21942272
+      },
+      {
+        "ok": true,
+        "milliseconds": 88.9842,
+        "workingSetBytes": 21934080
+      },
+      {
+        "ok": true,
+        "milliseconds": 88.2621,
+        "workingSetBytes": 21921792
+      },
+      {
+        "ok": true,
+        "milliseconds": 98.9138,
+        "workingSetBytes": 21921792
+      },
+      {
+        "ok": true,
+        "milliseconds": 86.0237,
+        "workingSetBytes": 21925888
+      },
+      {
+        "ok": true,
+        "milliseconds": 96.1223,
+        "workingSetBytes": 21934080
+      },
+      {
+        "ok": true,
+        "milliseconds": 90.1073,
+        "workingSetBytes": 21942272
+      },
+      {
+        "ok": true,
+        "milliseconds": 89.3538,
+        "workingSetBytes": 21925888
+      },
+      {
+        "ok": true,
+        "milliseconds": 89.5595,
+        "workingSetBytes": 21917696
+      },
+      {
+        "ok": true,
+        "milliseconds": 92.4565,
+        "workingSetBytes": 21929984
+      },
+      {
+        "ok": true,
+        "milliseconds": 111.999,
+        "workingSetBytes": 21925888
+      },
+      {
+        "ok": true,
+        "milliseconds": 102.172,
+        "workingSetBytes": 21938176
+      }
+    ],
+    "p95_ms": 102.172,
+    "median_ms": 89.8334
+  },
+  "notes": "Cold process; OS file cache not flushed. Synthetic fixtures. Hidden shell control creation; not a visual first-frame or usability benchmark.",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pdfium_sha256": "b9324fe77556753e24443b8ff1d03b39a3aa01ccd6e56e7debb82922438e8965"
+}

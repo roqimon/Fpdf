@@ -1,0 +1,34 @@
+{
+  "corrupt.pdf": {
+    "bytes": 25,
+    "sha256": "ffc50b7f05d8dd389d9de7eea986d2e110f2d8dde6348a9f2840c84fef78835e"
+  },
+  "mixed.pdf": {
+    "bytes": 2009,
+    "sha256": "57f8811f8eb323585a9ed9b2f96afac1d4c4396638c8fbbb31f091ca2bc76ea5"
+  },
+  "no-outline.pdf": {
+    "bytes": 3332,
+    "sha256": "c372f1f6499e036462a608152142e7fb7e8a0a144f868a9ce809e82cdb0f091c"
+  },
+  "panduan-desain.pdf": {
+    "bytes": 68610,
+    "sha256": "bc687fa09124a0819c8c1f73a88ae2815f69e5140b1a7d4dc231008e3c2f5a2a"
+  },
+  "password.pdf": {
+    "bytes": 77546,
+    "sha256": "5501f31f89572809460bb945a08ff305f09aa0c8fc3f9071510e75cae55352ee"
+  },
+  "scan-100.pdf": {
+    "bytes": 54969,
+    "sha256": "a1b4fca9c2239ee2fa4b73e0b9237b3ba01102913560f994eeaa0d30927f0145"
+  },
+  "scan.pdf": {
+    "bytes": 1457679,
+    "sha256": "71ca703abcf51c8f70f8a904a8369a884b50a4bc02ec153b27eb06b9272b4861"
+  },
+  "text-100.pdf": {
+    "bytes": 39347,
+    "sha256": "783940569ab12d8e45acc78247cb36c16ad1f50ed197e2d0a3839c5457335adc"
+  }
+}
