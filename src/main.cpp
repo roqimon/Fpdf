@@ -1236,7 +1236,17 @@ static bool PromptPdfPassword(HWND hwndOwner, const std::wstring& filePath, bool
 static const wchar_t* PdfOpenError(unsigned long code) {
     switch(code){case 2:return L"File tidak dapat dibuka. Periksa lokasi dan izin akses.";case 3:return L"Format PDF tidak valid atau file rusak.";case 5:return L"Skema keamanan PDF ini tidak didukung.";case 6:return L"Struktur halaman PDF tidak dapat dibaca.";default:return L"PDF gagal dibuka. Penyebab tidak tersedia dari engine.";}
 }
+// PDFium dimuat malas (lazy): DLL 7,8 MB + InitLibrary hanya disentuh saat PDF
+// pertama dibuka, jadi jendela kosong tampil tanpa menunggu engine.
+static std::wstring g_pdfiumPath;
+static bool EnsurePdfium() {
+    if (g_app.pdf.hDll) return true;
+    if (g_app.pdf.Load(g_pdfiumPath.c_str())) return true;
+    MessageBoxW(g_app.hwndMain, L"Gagal memuat pdfium.dll. Pastikan pdfium.dll berada di folder yang sama.", L"Fpdf", MB_ICONERROR);
+    return false;
+}
 static bool OpenPdfFile(const std::wstring& inputPath) {
+    if (!EnsurePdfium()) return false;
     wchar_t absolute[32768]{};DWORD n=GetFullPathNameW(inputPath.c_str(),32768,absolute,nullptr);
     std::wstring path=n&&n<32768?absolute:inputPath;
     // If already open in a tab, switch to it
@@ -2246,11 +2256,7 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, LPWSTR lpCmdLine, int nCmdShow) 
     SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
     INITCOMMONCONTROLSEX ic{sizeof(ic),ICC_TAB_CLASSES|ICC_TREEVIEW_CLASSES|ICC_STANDARD_CLASSES};InitCommonControlsEx(&ic);
     g_app.dpi=GetDpiForSystem();
-    wchar_t exePath[32768]{};GetModuleFileNameW(nullptr,exePath,32768);std::wstring dllPath=exePath;dllPath=dllPath.substr(0,dllPath.find_last_of(L"\\")+1)+L"pdfium.dll";
-    if (!g_app.pdf.Load(dllPath.c_str())) {
-        MessageBoxW(nullptr, L"Gagal memuat pdfium.dll. Pastikan pdfium.dll berada di folder yang sama.", L"Fpdf", MB_ICONERROR);
-        return 1;
-    }
+    wchar_t exePath[32768]{};GetModuleFileNameW(nullptr,exePath,32768);g_pdfiumPath=exePath;g_pdfiumPath=g_pdfiumPath.substr(0,g_pdfiumPath.find_last_of(L"\\")+1)+L"pdfium.dll";
 
     WNDCLASSW wc{};
     wc.lpfnWndProc = MainWndProc;
